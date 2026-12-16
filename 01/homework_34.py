@@ -1,7 +1,6 @@
 import string
 
 def is_palindrome(text):
-
     new_text = ''
     for i in text:
         if i not in string.punctuation:

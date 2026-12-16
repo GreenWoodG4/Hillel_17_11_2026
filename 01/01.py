@@ -479,33 +479,13 @@ from time import process_time_ns
 # print('ОК')
 
 
-# word = 'a.'
-# word = word.lower().replace('.','')
-#
-#
-#
-# is_palindrome = word == word[::-1]
-#
-# print(is_palindrome)
-import string
-
-text = 'aurora'
-new_text = ''
-for i in text:
-    if i not in string.punctuation:
-        new_text += i
-
-print(new_text)
-
-new_text = new_text.lower().replace(' ', '')
-print(new_text)
-
-new_text = new_text == new_text[::-1]
-print(new_text)
 
 
+list_1 = [1, 2, 1, 1]
+# for i in list_1:
+#     cou_num = list_1.count(i)
+#     if cou_num == 1:
+#         print(i)
 
-
-
-
-
+count_num = [i for i in list_1 if list_1.count(i) == 1]
+print(*count_num)
