@@ -1,3 +1,4 @@
+from operator import truediv
 from time import process_time_ns
 
 # from random import random
@@ -478,26 +479,33 @@ from time import process_time_ns
 # print('ОК')
 
 
-x = [1,2,3,4]
-y = "".join([str(i) for i in x])
-print(y)
-# z = int(y) + 1
-# d =
-# print(
+# word = 'a.'
+# word = word.lower().replace('.','')
 #
-# # text = ''
-# # for (i) in x:
-# #     text.join(str(i))
-# #     text += str(i)
-# # print(int(text))
+#
+#
+# is_palindrome = word == word[::-1]
+#
+# print(is_palindrome)
+import string
+
+text = 'aurora'
+new_text = ''
+for i in text:
+    if i not in string.punctuation:
+        new_text += i
+
+print(new_text)
+
+new_text = new_text.lower().replace(' ', '')
+print(new_text)
+
+new_text = new_text == new_text[::-1]
+print(new_text)
 
 
-# x = 1235
-# # digits = []
-# # for i in str(x):
-# #     digits.append(int(i))
-#
-#
-#
-# digits = [int(i) for i in str(x)]
-# print(digits)
+
+
+
+
+
