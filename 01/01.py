@@ -479,13 +479,23 @@ from time import process_time_ns
 # print('ОК')
 
 
+text = '''When I was One I had just begun When I was Two I was nearly new '''
+words = ['i', 'was', 'three', 'near']
+count = []
+text_words = text.lower().split()
+print(text_words)
+for i in words:
+    count.append(text_words.count(i))
+
+print(count)
+result = dict(zip(words, count))
+print(result)
 
 
-list_1 = [1, 2, 1, 1]
-# for i in list_1:
-#     cou_num = list_1.count(i)
-#     if cou_num == 1:
-#         print(i)
 
-count_num = [i for i in list_1 if list_1.count(i) == 1]
-print(*count_num)
+
+
+
+
+
+# print(text.lower().count('i'))
