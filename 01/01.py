@@ -479,23 +479,7 @@ from time import process_time_ns
 # print('ОК')
 
 
-text = '''When I was One I had just begun When I was Two I was nearly new '''
-words = ['i', 'was', 'three', 'near']
-count = []
-text_words = text.lower().split()
-print(text_words)
-for i in words:
-    count.append(text_words.count(i))
 
-print(count)
-result = dict(zip(words, count))
+list_1 =(10.2, -2.2, 0, 1.1, 0.5)
+result = max(list_1) - min(list_1)
 print(result)
-
-
-
-
-
-
-
-
-# print(text.lower().count('i'))
