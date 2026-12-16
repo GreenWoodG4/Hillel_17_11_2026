@@ -1,5 +1,4 @@
-from idlelib.debugger_r import restart_subprocess_debugger
-from unittest import result
+from time import process_time_ns
 
 # from random import random
 
@@ -477,3 +476,28 @@ from unittest import result
 # assert second_index("hi", "h") is None, 'Test3'
 # assert second_index("Hello, hello", "lo") == 10, 'Test4'
 # print('ОК')
+
+
+x = [1,2,3,4]
+y = "".join([str(i) for i in x])
+print(y)
+# z = int(y) + 1
+# d =
+# print(
+#
+# # text = ''
+# # for (i) in x:
+# #     text.join(str(i))
+# #     text += str(i)
+# # print(int(text))
+
+
+# x = 1235
+# # digits = []
+# # for i in str(x):
+# #     digits.append(int(i))
+#
+#
+#
+# digits = [int(i) for i in str(x)]
+# print(digits)
