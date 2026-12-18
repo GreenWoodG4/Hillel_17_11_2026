@@ -1,4 +1,5 @@
 from operator import truediv
+from string import digits
 from time import process_time_ns
 
 # from random import random
@@ -478,7 +479,16 @@ from time import process_time_ns
 # assert second_index("Hello, hello", "lo") == 10, 'Test4'
 # print('ОК')
 
+import string
+text = ".., and so on ..."
+clean = ""
+for ch in text:
+    if ch.isalnum() or ch == "'":
+        clean += ch
+    else:
+        clean += ' '
 
-from inspect import isgenerator
 
-print(isgenerator)
+a = clean.split()[0]
+
+print(a)
