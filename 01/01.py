@@ -479,7 +479,6 @@ from time import process_time_ns
 # print('ОК')
 
 
+from inspect import isgenerator
 
-list_1 =(10.2, -2.2, 0, 1.1, 0.5)
-result = max(list_1) - min(list_1)
-print(result)
+print(isgenerator)
