@@ -480,15 +480,10 @@ from time import process_time_ns
 # print('ОК')
 
 import string
-text = ".., and so on ..."
-clean = ""
-for ch in text:
-    if ch.isalnum() or ch == "'":
-        clean += ch
-    else:
-        clean += ' '
 
 
-a = clean.split()[0]
-
-print(a)
+a = 2494563894038
+b = str(a)
+print(b)
+print(b[-1])
+b.
