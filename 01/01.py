@@ -482,8 +482,14 @@ from time import process_time_ns
 import string
 
 
-a = 2494563894038
-b = str(a)
-print(b)
-print(b[-1])
-b.
+# def count_to_five():
+#     n = 1
+#     while n <= 5:
+#         yield n
+#         n += 1
+#
+# for x in count_to_five():
+#     print(x)
+
+a = 9 % 3 == 0
+print(a)
