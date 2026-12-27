@@ -482,14 +482,16 @@ from time import process_time_ns
 import string
 
 
-# def count_to_five():
-#     n = 1
-#     while n <= 5:
-#         yield n
-#         n += 1
-#
-# for x in count_to_five():
-#     print(x)
+text = input('enter: ')
+char = []
+for i in text:
+    if text.count(i) > 1 and f"'{i}'" not in char:
+        char.append(f"'{i}'")
+if char:
+    print('Char', " and ".join(char), 'repeat.')
+else:
+    print('Text uniq')
 
-a = 9 % 3 == 0
-print(a)
+
+
+
